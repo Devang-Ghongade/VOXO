@@ -5,6 +5,30 @@
 
 VOXO is a MERN real-time private messaging application. It includes cookie-based authentication, a protected people directory, persisted one-to-one conversations, message history, and authenticated Socket.IO events.
 
+## Screenshots
+
+### Login
+
+![VOXO login screen](client/public/screenshots/login.jpg)
+
+### Dashboard
+
+![VOXO messaging dashboard](client/public/screenshots/dashboard.jpg)
+
+### Chat Interface
+
+![VOXO private chat interface](client/public/screenshots/chat-interface.jpg)
+
+## Features
+
+- Account registration, login, and logout with secure password hashing and revocable HttpOnly JWT sessions
+- Protected user search by name or email
+- Persistent one-to-one private messaging and conversation history
+- Real-time message delivery through Socket.IO
+- Live typing indicators and online presence
+- Unread message counts
+- Sent, delivered, and read receipts
+
 ## Project structure
 
 - `client/` — React 19, Vite, Tailwind CSS 4, REST clients and one authenticated Socket.IO connection
